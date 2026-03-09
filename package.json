@@ -1,0 +1,21 @@
+{
+  "name": "robinhood-download",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node src/app.js",
+    "investigate": "node src/app.js investigate",
+    "download": "node src/app.js download",
+    "report": "node src/app.js report",
+    "report:csv": "node src/app.js report --csv",
+    "probe": "node src/app.js probe"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "pdf2json": "^4.0.2",
+    "puppeteer": "^24.38.0"
+  }
+}
