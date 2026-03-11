@@ -19,8 +19,8 @@ async function loadCachedToken() {
 async function saveToken(accessToken) {
   const data = {
     access_token: accessToken,
-    // Cache for 12 hours (tokens typically last 24h)
-    expires_at: Date.now() + 12 * 60 * 60 * 1000,
+    // Cache for 30 days to match Robinhood's "remember me" session
+    expires_at: Date.now() + 30 * 24 * 60 * 60 * 1000,
   };
   await writeFile(TOKEN_FILE, JSON.stringify(data, null, 2), 'utf8');
 }
